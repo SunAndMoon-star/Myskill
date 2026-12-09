@@ -21,13 +21,13 @@
 1. 克隆本仓库：
 
    ```bash
-   git clone https://github.com/<your-name>/<repo-name>.git
+   git clone https://github.com/SunAndMoon-star/Myskill.git
    ```
 
 2. 进入目标 Skill 目录，查看对应 README：
 
    ```bash
-   cd <repo-name>/novel-landmine-check
+   cd Myskill/novel-landmine-check
    ```
 
 3. 按照该 Skill 的说明，将相关配置复制到你的平台配置目录，或在平台中按对应方式加载使用。
